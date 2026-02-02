@@ -1,0 +1,26 @@
+{
+  "name": "SlideAI - AI Presentation Maker",
+  "short_name": "SlideAI",
+  "description": "Create stunning presentations with AI. Best alternative to SlidePlayer, SlideShare & Scribd.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
